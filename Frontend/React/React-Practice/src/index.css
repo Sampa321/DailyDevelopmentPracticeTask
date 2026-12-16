@@ -11,3 +11,15 @@
  body{
     background-color: rgb(165, 165, 242);
  }
+
+.check{
+    text-decoration: line-through;
+}
+
+.todo-name{
+ font-weight: bold;
+}
+
+img{
+    height: 20px;
+}
